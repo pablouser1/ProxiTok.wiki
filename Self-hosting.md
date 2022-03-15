@@ -1,7 +1,11 @@
 This will cover all methods and configurations available to host your own Proxitok instance
 
 # Docker (Recommended)
-Clone the repo and run
+There's a ready to use image made in [this](https://github.com/PussTheCat-org/docker-proxitok-quay) repo.
+
+You can use that repo or the already included on this repo.
+
+Run this command to build and run the instance:
 ```bash
 docker-compose up
 ```
