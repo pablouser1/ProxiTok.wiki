@@ -1,11 +1,10 @@
-# Self-hosting
 This will cover all methods and configurations available to host your own Proxitok instance
 
-## Docker
+# Docker
 TODO
 
-## Manual
-### Requirements
+# Manual
+## Requirements
 * php >= 7.3
 * Redis (recommended)
 * chromedriver (necessary if running on Standard mode), more info [here](https://github.com/pablouser1/TikScraperPHP/blob/master/README.md)
