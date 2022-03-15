@@ -9,7 +9,7 @@ Path to the template engine cache (example: /tmp/latte)
 Leave commented for default (./cache/latte)
 
 ## API_FORCE_LEGACY
-Forces legacy mode for the TikTok Wrapper. More info [here](https://github.com/pablouser1/TikScraperPHP/blob/master/README.md#legacy-mode)
+1 to force legacy mode for the TikTok Wrapper. More info [here](https://github.com/pablouser1/TikScraperPHP/blob/master/README.md#legacy-mode)
 
 ## API_SIGNER_URL
 URL for remote signer. More info [here](https://github.com/pablouser1/TikScraperPHP/blob/master/README.md#standard-mode-recommended)
