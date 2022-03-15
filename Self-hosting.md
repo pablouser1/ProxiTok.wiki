@@ -1,7 +1,11 @@
 This will cover all methods and configurations available to host your own Proxitok instance
 
-# Docker
-TODO
+# Docker (Recommended)
+Clone the repo and run
+```bash
+docker-compose up
+```
+Your instance will be available on http://localhost:8080
 
 # Manual
 ## Requirements
