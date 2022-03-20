@@ -3,7 +3,7 @@ This will cover all methods and configurations available to host your own Proxit
 # Docker (Recommended)
 There's a ready to use image made in [this](https://github.com/PussTheCat-org/docker-proxitok-quay) repo.
 
-You can use that repo or the already included on this repo.
+You can use that repo (stable) or the already included on this repo (latest version)
 
 Run this command to build and run the instance:
 ```bash
