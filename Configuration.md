@@ -1,5 +1,5 @@
-# APP_PATH
-Path where the root directory of the app is located (example: /proxitok) LEAVE EMPTY IF IS /
+# APP_URL
+URL where the root directory of the app is located (example: http://localhost:8000)
 
 # LATTE_CACHE
 Path to the template engine cache (example: /tmp/latte)
