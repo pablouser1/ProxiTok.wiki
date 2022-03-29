@@ -1,5 +1,5 @@
-# APP_URL
-URL where the root directory of the app is located (example: http://localhost:8000)
+# APP_PATH
+Path where the root directory of the app is located (example: /proxitok) LEAVE EMPTY IF IS /
 
 # LATTE_CACHE
 Path to the template engine cache (example: /tmp/latte)
@@ -27,11 +27,3 @@ Cache engine to use, values can be:
 ## json
 ### API_CACHE_JSON
 Path to Api's cache, leave commented for ./cache/api
-
-# Proxy
-Proxy Config, will be used to make TikTok requests, useful if having VERIFY_CODE issues
-
-* PROXY_HOST=HOSTNAME
-* PROXY_PORT=8080
-* PROXY_USERNAME=USERNAME
-* PROXY_PASSWORD=PASSWORD
