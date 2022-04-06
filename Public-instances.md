@@ -4,4 +4,4 @@ If you want to include your own public instance please open a new issue.
 
 | URL | Country |
 | :---: | :---: |
-| [proxitok.herokuapp.com](https://proxitok.herokuapp.com) | :ireland: |
+| [proxitok.herokuapp.com](https://proxitok.herokuapp.com) (Official) | :ireland: |
