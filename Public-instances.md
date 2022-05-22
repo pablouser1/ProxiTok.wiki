@@ -1,6 +1,6 @@
 This is a list with all the known public instances of ProxiTok.
 
-If you want to include your own public instance please open a new issue.
+If you want to include your own public instance please open a new issue with the url and the country where is hosted.
 
 | URL | Forced legacy mode | Country |
 | :---: | :---: | :---: |
