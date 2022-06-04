@@ -15,7 +15,7 @@ Your instance will be available on http://localhost:8080
 ## Requirements
 * php >= 7.4
 * Redis (recommended)
-* chromedriver or a signing service (necessary if running on Standard mode), more info [here](https://github.com/pablouser1/TikScraperPHP/blob/master/README.md)
+* chromedriver or a signing service, more info [here](https://github.com/pablouser1/TikScraperPHP/blob/master/README.md)
 
 Clone the repository and fetch the requiered external packages with:
 ```bash
