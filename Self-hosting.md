@@ -27,3 +27,7 @@ Then you can run it using for example the PHP Development Server with:
 ```bash
 php -S localhost:8080
 ```
+
+# Heroku
+You may also use a ready-to-use Heroku deployment:
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://www.heroku.com/deploy/?template=https://github.com/pablouser1/ProxiTok)
