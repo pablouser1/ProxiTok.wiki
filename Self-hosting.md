@@ -14,7 +14,9 @@ Your instance will be available on http://localhost:8080
 # Manual
 ## Requirements
 * php >= 7.4
-* Redis (recommended)
+* mbstring extension
+* xml extension
+* Redis (_heavily_ recommended)
 * chromedriver or a signing service, more info [here](https://github.com/pablouser1/TikScraperPHP/blob/master/README.md)
 
 Clone the repository and fetch the requiered external packages with:
