@@ -7,3 +7,4 @@ If you want to include your own public instance please open a new issue with the
 | [proxitok.herokuapp.com](https://proxitok.herokuapp.com) (Official) | No | :ireland: |
 | [proxitok.pussthecat.org](https://proxitok.pussthecat.org/) | No | :de: |
 | [proxitok.privacydev.net](https://proxitok.privacydev.net) | No | :us: |
+| [tok.habedieeh.re](https://tok.habedieeh.re) | No | :canada: |
