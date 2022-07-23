@@ -7,15 +7,17 @@ You can use that repo (stable) or the already included on this repo (latest vers
 
 Run this command to build and run the instance:
 ```bash
-docker-compose up
+APP_URL='https://example.com' docker-compose up
 ```
+
+Replace https://example.com with the URL of your instance
+
 Your instance will be available on http://localhost:8080
 
 # Manual
 ## Requirements
 * php >= 7.4
-* mbstring extension
-* xml extension
+* mbstring and xml PHP extensions
 * Redis (_heavily_ recommended)
 * chromedriver or a signing service, more info [here](https://github.com/pablouser1/TikScraperPHP/blob/master/README.md)
 
