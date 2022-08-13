@@ -19,7 +19,7 @@ Your instance will be available on http://localhost:8080
 * php >= 7.4
 * mbstring and xml PHP extensions
 * Redis (_heavily_ recommended)
-* chromedriver or a signing service, more info [here](https://github.com/pablouser1/TikScraperPHP/blob/master/README.md)
+* chromedriver or a signing service, more info [here](https://github.com/pablouser1/TikScraperPHP#signing)
 
 Clone the repository and fetch the requiered external packages with:
 ```bash
