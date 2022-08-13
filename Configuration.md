@@ -1,26 +1,29 @@
-# APP_URL
-URL where the root directory of the app is located (example: http://localhost:8000)
+# Active
+| Key | Description | Options | Default | Example |
+| :--: | :--: | :--: | :--: | :--: |
+| APP_URL | URL where the root directory of the app is located | - | / | http://localhost:8000 |
+| LATTE_CACHE | Path to the template engine cache | - | ./cache/latte | /tmp/latte |
+| API_SIGNER (more info [here](https://github.com/pablouser1/TikScraperPHP#signing)) | Signing method to use | remote, browser | - | remote |
+| API_SIGNER_URL | URL for signer | - | - | http://localhost:8080/signature |
+| API_TEST_ENDPOINTS | Enable test endpoints (t.tiktok.com). May help bypassing captcha | 1, 0 | 0 | 1 |
+| API_CACHE | Cache engine to use | redis, json | - | redis |
 
-# LATTE_CACHE
-Path to the template engine cache (example: /tmp/latte)
-Leave commented for default (./cache/latte)
+## Redis cache
+| Key | Example | Note |
+| :--: | :--: | :--: |
+| REDIS_HOST | localhost | Host or path to unix socket |
+| REDIS_PORT | 6379 | Set to -1 to use unix socket |
+| REDIS_PASSWORD | password | Leave commented for no password
 
-# API_SIGNER_URL
-URL for remote signer. More info [here](https://github.com/pablouser1/TikScraperPHP/blob/master/README.md#standard-mode-recommended)
+## JSON cache
+| Key | Example | Note |
+| :--: | :--: | :--: |
+| API_CACHE_JSON | /tmp/proxitok_redis | Leave commented for ./cache/api |
 
-# API_BROWSER_URL
-URL for chromedriver. More info [here](https://github.com/pablouser1/TikScraperPHP/blob/master/README.md#standard-mode-recommended)
+# Deprecated
+These settings are still available but will be removed in the future
 
-# API_TEST_ENDPOINTS
-1 to enable test endpoints (t.tiktok.com). May help bypassing VERIFY_CODE sometimes
-
-# API_CACHE
-Cache engine to use, values can be:
-## redis
-* REDIS_HOST=localhost (Host or path to unix socket)
-* REDIS_PORT=6379 (Set to -1 to use unix socket)
-* REDIS_PASSWORD=example (Leave commented for no password)
-
-## json
-### API_CACHE_JSON
-Path to Api's cache, leave commented for ./cache/api
+| Key | Description | Options | Default | Example |
+| :--: | :--: | :--: | :--: | :--: |
+| API_SIGNER_URL | URL for remote signer | - | - | http://localhost:8080/signature |
+| API_BROWSER_URL | URL for chromedriver signer | - | - | http://localhost:4444 |
