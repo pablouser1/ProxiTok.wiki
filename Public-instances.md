@@ -11,6 +11,7 @@ If you want to include your own public instance please open a new issue with the
 | [proxitok.esmailelbob.xyz](https://proxitok.esmailelbob.xyz) | No | :canada: |
 | [cringe.whatever.social](https://cringe.whatever.social) | Yes | :netherlands: |
 | [proxitok.dhusch.de](https://proxitok.dhusch.de) | No | :de: |
+| [proxitok.privacydev.net](https://proxitok.privacydev.net) | No | :us: |
 
 # Tor
 | URL |
