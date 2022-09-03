@@ -8,6 +8,14 @@
 | API_TEST_ENDPOINTS | Enable test endpoints (t.tiktok.com). May help bypassing captcha | 1, 0 | 0 | 1 |
 | API_CACHE | Cache engine to use | redis, json | - | redis |
 
+## Proxy
+| Key | Description | Options | Example |
+| :--: | :--: | :--: | :--: |
+| PROXY_HOST | Proxy host and protocol to be used on requests to Tiktok | Valid protocols: http:// or https:// or socks4:// or socks5:// | http://EXAMPLE_IP |
+| PROXY_PORT | Proxy port | - | 8080 |
+| PROXY_USERNAME | Proxy username | - | username |
+| PROXY_PASSWORD | Proxy password | - | password | 
+
 ## Redis cache
 | Key | Example | Note |
 | :--: | :--: | :--: |
