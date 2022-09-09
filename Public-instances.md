@@ -16,6 +16,7 @@ If you want to include your own public instance please open a new issue with the
 | [proxitok.privacydev.net](https://proxitok.privacydev.net) | No | :us: |
 | [proxitok.odyssey346.dev](https://proxitok.odyssey346.dev) | No | :poland: |
 | [tok.artemislena.eu](https://tok.artemislena.eu) | No | :de: |
+| [tok.adminforge.de](https://tok.adminforge.de)  | No | :de: |
 
 # Tor
 | URL |
