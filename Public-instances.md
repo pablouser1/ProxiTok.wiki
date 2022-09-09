@@ -15,8 +15,10 @@ If you want to include your own public instance please open a new issue with the
 | [proxitok.dhusch.de](https://proxitok.dhusch.de) | No | :de: |
 | [proxitok.privacydev.net](https://proxitok.privacydev.net) | No | :us: |
 | [proxitok.odyssey346.dev](https://proxitok.odyssey346.dev) | No | :poland: |
+| [tok.artemislena.eu](https://tok.artemislena.eu) | No | :de: |
 
 # Tor
 | URL |
 | :---: |
 | [proxitok.lqs5fjmajyp7rvp4qvyubwofzi6d4imua7vs237rkc4m5qogitqwrgyd.onion](http://proxitok.lqs5fjmajyp7rvp4qvyubwofzi6d4imua7vs237rkc4m5qogitqwrgyd.onion) |
+| [tok.lpoaj7z2zkajuhgnlltpeqh3zyq7wk2iyeggqaduhgxhyajtdt2j7wad.onion](http://tok.lpoaj7z2zkajuhgnlltpeqh3zyq7wk2iyeggqaduhgxhyajtdt2j7wad.onion) |
