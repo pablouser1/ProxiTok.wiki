@@ -17,9 +17,11 @@ If you want to include your own public instance please open a new issue with the
 | [proxitok.odyssey346.dev](https://proxitok.odyssey346.dev) | No | :poland: |
 | [tok.artemislena.eu](https://tok.artemislena.eu) | No | :de: |
 | [tok.adminforge.de](https://tok.adminforge.de)  | No | :de: |
+| [proxitok.manasiwibi.com](https://proxitok.manasiwibi.com) | No | :singapore: |
 
 # Tor
 | URL |
 | :---: |
 | [proxitok.esmail5pdn24shtvieloeedh7ehz3nrwcdivnfhfcedl7gf4kwddhkqd.onion](http://proxitok.esmail5pdn24shtvieloeedh7ehz3nrwcdivnfhfcedl7gf4kwddhkqd.onion) |
 | [tok.lpoaj7z2zkajuhgnlltpeqh3zyq7wk2iyeggqaduhgxhyajtdt2j7wad.onion](http://tok.lpoaj7z2zkajuhgnlltpeqh3zyq7wk2iyeggqaduhgxhyajtdt2j7wad.onion) |
+| [vywqfflneajejuhg7o5iklqvzemu2fcdrb3gtkvnyqsho6qin5svdsad.onion](http://vywqfflneajejuhg7o5iklqvzemu2fcdrb3gtkvnyqsho6qin5svdsad.onion) |
