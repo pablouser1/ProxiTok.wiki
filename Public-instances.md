@@ -17,6 +17,7 @@ If you want to include your own public instance please open a new issue with the
 | [tok.artemislena.eu](https://tok.artemislena.eu) | No | :de: |
 | [tok.adminforge.de](https://tok.adminforge.de)  | No | :de: |
 | [proxitok.manasiwibi.com](https://proxitok.manasiwibi.com) | No | :singapore: |
+| [tik.hostux.net](https://tik.hostux.net) | No | :fr: |
 
 # Tor
 | URL |
