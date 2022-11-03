@@ -23,14 +23,18 @@ Your instance will be available on http://localhost:8080
 
 Clone the repository and fetch the requiered external packages with:
 ```bash
-composer install
+composer install --no-dev # Remove no-dev flag if development
 ```
+
 Copy the .env.example file to .env and modify it. More info [here](Configuration)
 
 Then you can run it using for example the PHP Development Server with:
 ```bash
 php -S localhost:8080
 ```
+
+## Updating
+Please remember running `composer install` after pulling the new changes. This will sync your dependencies with the new `composer.lock` file.
 
 # Heroku
 You may also use a ready-to-use Heroku deployment:
