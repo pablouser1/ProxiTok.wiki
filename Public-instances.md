@@ -18,6 +18,7 @@ If you want to include your own public instance please open a new issue with the
 | [tok.adminforge.de](https://tok.adminforge.de)  | No | :de: |
 | [proxitok.manasiwibi.com](https://proxitok.manasiwibi.com) | No | :singapore: |
 | [tik.hostux.net](https://tik.hostux.net) | No | :fr: |
+| [tt.vern.cc](https://tt.vern.cc) | No | :canada: |
 
 # Tor
 | URL |
@@ -25,3 +26,9 @@ If you want to include your own public instance please open a new issue with the
 | [proxitok.esmail5pdn24shtvieloeedh7ehz3nrwcdivnfhfcedl7gf4kwddhkqd.onion](http://proxitok.esmail5pdn24shtvieloeedh7ehz3nrwcdivnfhfcedl7gf4kwddhkqd.onion) |
 | [tok.lpoaj7z2zkajuhgnlltpeqh3zyq7wk2iyeggqaduhgxhyajtdt2j7wad.onion](http://tok.lpoaj7z2zkajuhgnlltpeqh3zyq7wk2iyeggqaduhgxhyajtdt2j7wad.onion) |
 | [vywqfflneajejuhg7o5iklqvzemu2fcdrb3gtkvnyqsho6qin5svdsad.onion](http://vywqfflneajejuhg7o5iklqvzemu2fcdrb3gtkvnyqsho6qin5svdsad.onion) |
+| [tt.vernccvbvyi5qhfzyqengccj7lkove6bjot2xhh5kajhwvidqafczrad.onion](http://tt.vernccvbvyi5qhfzyqengccj7lkove6bjot2xhh5kajhwvidqafczrad.onion) |
+
+# I2P
+| URL |
+| :---: |
+| [vern2gwxbtxzhb3rgchv4kbhlqppijhjqg7rmgvp4c5bxihxcm3a.b32.i2p](http://vern2gwxbtxzhb3rgchv4kbhlqppijhjqg7rmgvp4c5bxihxcm3a.b32.i2p) |
