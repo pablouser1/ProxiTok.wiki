@@ -11,7 +11,6 @@ If you want to include your own public instance please open a new issue with the
 | [proxitok.pussthecat.org](https://proxitok.pussthecat.org) | No | :de: |
 | [tok.habedieeh.re](https://tok.habedieeh.re) | No | :canada: |
 | [proxitok.esmailelbob.xyz](https://proxitok.esmailelbob.xyz) | No | :canada: |
-| [proxitok.dhusch.de](https://proxitok.dhusch.de) | No | :de: |
 | [proxitok.privacydev.net](https://proxitok.privacydev.net) | No | :us: |
 | [proxitok.odyssey346.dev](https://proxitok.odyssey346.dev) | No | :poland: |
 | [tok.artemislena.eu](https://tok.artemislena.eu) | No | :de: |
