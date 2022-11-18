@@ -18,6 +18,7 @@ If you want to include your own public instance please open a new issue with the
 | [proxitok.manasiwibi.com](https://proxitok.manasiwibi.com) | No | :singapore: |
 | [tik.hostux.net](https://tik.hostux.net) | No | :fr: |
 | [tt.vern.cc](https://tt.vern.cc) | No | :canada: |
+| [proxitok.mha.fi](https://proxitok.mha.fi) | Yes | :fr: |
 
 # Tor
 | URL |
