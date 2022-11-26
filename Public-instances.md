@@ -17,7 +17,7 @@ If you want to include your own public instance please open a new issue with the
 | [tok.adminforge.de](https://tok.adminforge.de)  | No | :de: |
 | [proxitok.manasiwibi.com](https://proxitok.manasiwibi.com) | No | :singapore: |
 | [tik.hostux.net](https://tik.hostux.net) | No | :fr: |
-| [tt.vern.cc](https://tt.vern.cc) | No | :canada: |
+| [tt.vern.cc](https://tt.vern.cc) | No | :us: |
 | [proxitok.mha.fi](https://proxitok.mha.fi) | Yes | :fr: |
 | [proxitok.pufe.org](https://proxitok.pufe.org) | No | :new_zealand: |
 | [proxitok.marcopisco.com](https://proxitok.marcopisco.com) | Yes | :portugal: |
