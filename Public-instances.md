@@ -22,6 +22,7 @@ If you want to include your own public instance please open a new issue with the
 | [proxitok.pufe.org](https://proxitok.pufe.org) | No | :new_zealand: |
 | [proxitok.marcopisco.com](https://proxitok.marcopisco.com) | Yes | :portugal: |
 | [cringe.whatever.social](https://cringe.whatever.social) | No | :us: |
+| [proxitok.lunar.icu](https://proxitok.lunar.icu) | Yes | :de: |
 
 # Tor
 | URL |
