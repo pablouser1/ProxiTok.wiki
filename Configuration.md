@@ -6,7 +6,7 @@
 | API_SIGNER (more info [here](https://github.com/pablouser1/TikScraperPHP#signing)) | Signing method to use | remote, browser | - | remote |
 | API_SIGNER_URL | URL for signer | - | - | http://localhost:8080/signature |
 | API_TEST_ENDPOINTS | Enable test endpoints (t.tiktok.com). May help bypassing captcha | 1, 0 | 0 | 1 |
-| API_CACHE | Cache engine to use | redis, json | - | redis |
+| API_CACHE | Cache engine to use | redis, apcu, json | - | redis |
 
 ## Proxy
 | Key | Description | Options | Example |
