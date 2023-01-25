@@ -21,7 +21,7 @@ Your instance will be available on http://localhost:8080
 ## Requirements
 * php >= 7.4
 * mbstring and xml PHP extensions
-* Redis (_heavily_ recommended)
+* apcu (for smaller servers) or Redis (_heavily_ recommended for public instances)
 * chromedriver or a signing service, more info [here](https://github.com/pablouser1/TikScraperPHP#signing)
 
 Clone the repository and fetch the requiered external packages with:
