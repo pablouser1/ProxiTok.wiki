@@ -19,7 +19,6 @@ If you want to include your own public instance please open a new issue with the
 | [proxitok.pufe.org](https://proxitok.pufe.org) | No | :new_zealand: |
 | [cringe.whatever.social](https://cringe.whatever.social) | No | :us: |
 | [proxitok.lunar.icu](https://proxitok.lunar.icu) | Yes | :de: |
-| [tok.thekitty.zone](https://tok.thekitty.zone) | No | :de: |
 | [proxitok.privacy.com.de](https://proxitok.privacy.com.de) | No | :de: |
 | [tiktok.chauvet.pro](https://tiktok.chauvet.pro) | No | :fr: |
 
