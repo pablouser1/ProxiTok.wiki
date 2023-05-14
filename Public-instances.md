@@ -16,7 +16,6 @@ If you want to include your own public instance please open a new issue with the
 | [tok.adminforge.de](https://tok.adminforge.de)  | No | :de: |
 | [tik.hostux.net](https://tik.hostux.net) | No | :fr: |
 | [tt.vern.cc](https://tt.vern.cc) | No | :us: |
-| [proxitok.pufe.org](https://proxitok.pufe.org) | No | :new_zealand: |
 | [cringe.whatever.social](https://cringe.whatever.social) | No | :us: |
 | [proxitok.lunar.icu](https://proxitok.lunar.icu) | Yes | :de: |
 | [proxitok.privacy.com.de](https://proxitok.privacy.com.de) | No | :de: |
