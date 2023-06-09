@@ -20,6 +20,7 @@ If you want to include your own public instance please open a new issue with the
 | [proxitok.lunar.icu](https://proxitok.lunar.icu) | Yes | :de: |
 | [proxitok.privacy.com.de](https://proxitok.privacy.com.de) | No | :de: |
 | [tiktok.chauvet.pro](https://tiktok.chauvet.pro) | No | :fr: |
+| [cringe.whateveritworks.org](https://cringe.whateveritworks.org) | Yes | :de: |
 
 # Tor
 | URL |
