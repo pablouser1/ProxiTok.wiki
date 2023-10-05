@@ -23,6 +23,7 @@ If you want to include your own public instance please open a new issue with the
 | [cringe.seitan-ayoub.lol](https://cringe.seitan-ayoub.lol) | No | :de: |
 | [proxitok.kyun.li](https://proxitok.kyun.li) | No | :romania: |
 | [cringe.datura.network](https://cringe.datura.network) | No | :de: |
+| [tt.opnxng.com](https://tt.opnxng.com) | No | :singapore: |
 | [proxitok.tinfoil-hat.net](https://proxitok.tinfoil-hat.net) | No | :de: |
 
 # Tor
