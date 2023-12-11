@@ -2,8 +2,6 @@ This is a list with all the known public instances of ProxiTok.
 
 If you want to include your own public instance please open a new issue with the url, the country where is hosted and if you are using Cloudflare.
 
-**About the official Heroku instance**: As you may already know, Heroku is planning to discontinue the Free Tier option. That's why now the official instance is hosted on my personal VPS. If you were using the official instance please change to the new one.
-
 # Clearnet
 | URL | Cloudflare | Country |
 | :---: | :---: | :---: |
