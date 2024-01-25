@@ -25,6 +25,7 @@ If you want to include your own public instance please open a new issue with the
 | [proxitok.tinfoil-hat.net](https://proxitok.tinfoil-hat.net) | No | :de: |
 | [tiktok.wpme.pl](https://tiktok.wpme.pl) | Yes | :de: |
 | [proxitok.r4fo.com](https://proxitok.r4fo.com) | Yes | :netherlands: |
+| [proxitok.belloworld.it](https://proxitok.belloworld.it) | No | :de: |
 
 # Tor
 | URL |
