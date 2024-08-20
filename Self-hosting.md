@@ -15,14 +15,16 @@ APP_URL='https://example.com' docker-compose up
 
 Replace https://example.com with the URL of your instance
 
+You may also need to add an `API_VERIFYFP` value for bypassing captchas. You may get this value from entering TikTok on a browser and copying the `s_v_web_id` cookie value after successfully answering a captcha.
+
 Your instance will be available on http://localhost:8080
 
 # Manual
 ## Requirements
-* php >= 7.4
+* php >= 8.1
 * mbstring and xml PHP extensions
 * apcu (for smaller servers) or Redis (_heavily_ recommended for public instances)
-* chromedriver or a signing service, more info [here](https://github.com/pablouser1/TikScraperPHP#signing)
+* chromedriver
 
 Clone the repository and fetch the requiered external packages with:
 ```bash
@@ -40,6 +42,8 @@ php -S localhost:8080
 Please remember running `composer install` after pulling the new changes. This will sync your dependencies with the new `composer.lock` file.
 
 # Heroku
+**WARNING** Heroku deployment is currently broken
+
 You may also use a ready-to-use Heroku deployment:
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://www.heroku.com/deploy/?template=https://github.com/pablouser1/ProxiTok)
