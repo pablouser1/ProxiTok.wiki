@@ -3,18 +3,10 @@
 | :--: | :--: | :--: | :--: | :--: |
 | APP_URL | URL where the root directory of the app is located | - | / | http://localhost:8000 |
 | LATTE_CACHE | Path to the template engine cache | - | ./cache/latte | /tmp/latte |
-| API_SIGNER (more info [here](https://github.com/pablouser1/TikScraperPHP#signing)) | Signing method to use | remote, browser | - | remote |
-| API_SIGNER_URL | URL for signer | - | - | http://localhost:8080/signature |
-| API_TEST_ENDPOINTS | Enable test endpoints (t.tiktok.com). May help bypassing captcha | 1, 0 | 0 | 1 |
+| API_CHROMEDRIVER | URL to chromedriver instance | - | http://localhost:4444 | http://localhost:4444 |
+| API_VERIFYFP | Token to bypass captcha requests | - | 
 | API_CACHE | Cache engine to use | redis, apcu, json | - | redis |
-
-## Proxy
-| Key | Description | Options | Example |
-| :--: | :--: | :--: | :--: |
-| PROXY_HOST | Proxy host and protocol to be used on requests to Tiktok | Valid protocols: http:// or https:// or socks4:// or socks5:// | http://EXAMPLE_IP |
-| PROXY_PORT | Proxy port | - | 8080 |
-| PROXY_USERNAME | Proxy username | - | username |
-| PROXY_PASSWORD | Proxy password | - | password | 
+| PROXY | Proxy url | - | None | http://user:password@localhost:1234 
 
 ## Redis cache
 | Key | Example | Note |
@@ -27,11 +19,3 @@
 | Key | Example | Note |
 | :--: | :--: | :--: |
 | API_CACHE_JSON | /tmp/proxitok_redis | Leave commented for ./cache/api |
-
-# Deprecated
-These settings are still available but will be removed in the future
-
-| Key | Description | Options | Default | Example |
-| :--: | :--: | :--: | :--: | :--: |
-| API_SIGNER_URL | URL for remote signer | - | - | http://localhost:8080/signature |
-| API_BROWSER_URL | URL for chromedriver signer | - | - | http://localhost:4444 |
