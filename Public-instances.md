@@ -8,7 +8,6 @@ If you want to include your own public instance please open a new issue with the
 | [proxitok.pabloferreiro.es](https://proxitok.pabloferreiro.es) (Official) | No | :austria: |
 | [proxitok.pussthecat.org](https://proxitok.pussthecat.org) | No | :de: |
 | [tok.habedieeh.re](https://tok.habedieeh.re) | No | :canada: |
-| [proxitok.esmailelbob.xyz](https://proxitok.esmailelbob.xyz) | No | :canada: |
 | [proxitok.privacydev.net](https://proxitok.privacydev.net) | No | :fr: |
 | [tok.artemislena.eu](https://tok.artemislena.eu) | No | :de: |
 | [tok.adminforge.de](https://tok.adminforge.de)  | No | :de: |
@@ -19,7 +18,6 @@ If you want to include your own public instance please open a new issue with the
 | [proxitok.privacy.com.de](https://proxitok.privacy.com.de) | No | :de: |
 | [cringe.whateveritworks.org](https://cringe.whateveritworks.org) | Yes | :de: |
 | [cringe.seitan-ayoub.lol](https://cringe.seitan-ayoub.lol) | No | :de: |
-| [proxitok.kyun.li](https://proxitok.kyun.li) | No | :romania: |
 | [cringe.datura.network](https://cringe.datura.network) | No | :de: |
 | [tt.opnxng.com](https://tt.opnxng.com) | No | :singapore: |
 | [proxitok.tinfoil-hat.net](https://proxitok.tinfoil-hat.net) | No | :de: |
