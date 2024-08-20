@@ -5,7 +5,7 @@ If you want to include your own public instance please open a new issue with the
 # Clearnet
 | URL | Cloudflare | Country |
 | :---: | :---: | :---: |
-| [proxitok.pabloferreiro.es](https://proxitok.pabloferreiro.es) (Official) | No | :de: |
+| [proxitok.pabloferreiro.es](https://proxitok.pabloferreiro.es) (Official) | No | :austria: |
 | [proxitok.pussthecat.org](https://proxitok.pussthecat.org) | No | :de: |
 | [tok.habedieeh.re](https://tok.habedieeh.re) | No | :canada: |
 | [proxitok.esmailelbob.xyz](https://proxitok.esmailelbob.xyz) | No | :canada: |
